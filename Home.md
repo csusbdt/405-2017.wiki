@@ -4,3 +4,5 @@
 * Nodejs
 * Bootstrap
 * React
+
+See [app project](https://github.com/csusbdt/app) for example code.
