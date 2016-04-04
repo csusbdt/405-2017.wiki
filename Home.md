@@ -1,7 +1,7 @@
 ## Topics
 
 * Build a wiki -- guiding project to introduce course topics
-* Nodejs
+* PHP, MySQL
 * Bootstrap
 * React
 * Third party authentication?
