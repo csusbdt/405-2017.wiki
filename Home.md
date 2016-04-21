@@ -1,13 +1,13 @@
 ## Topics
 
-* Build a wiki -- guiding project to introduce course topics -- needs nodejs
+* Build a wiki -- guiding project to introduce course topics -- needs nodejs or mod_rewrite with PHP
 * MySQL
+* PHP
 * React
 * Third party authentication?
 
 Students select one of several possible projects and implement it using the wiki project as a demonstration.  Projects:
 
-* wiki
 * visual novel
 * blogging system
 
