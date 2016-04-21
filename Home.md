@@ -13,5 +13,6 @@ Students select one of several possible projects and implement it using the wiki
 
 See [app project](https://github.com/csusbdt/app) for example nodejs code.
 
-Maybe use Express.  See [Nodejs tutorial](http://www.tutorialspoint.com/nodejs/).
+Maybe use Express.  See [Nodejs tutorial](http://www.tutorialspoint.com/nodejs/) or [this one](https://blog.udemy.com/node-js-tutorial/).
+
 
