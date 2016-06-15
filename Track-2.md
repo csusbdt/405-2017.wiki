@@ -20,13 +20,15 @@ $jsonString = json_encode($responseObject);
 print($jsonString);
 ~~~
 
-The expression <code>array(counter => $counter)</code> constructs an associative array with a single key named "counter" associate with the value _39_, assuming for this example that the page count is 39.  We can also refer to this associative array as an _object_; they are similar to objects in Javascript.
+The expression <code>array(counter => $counter)</code> constructs an associative array with a single key named "counter" associated with the value _39_.  Associative arrays in PHP are similar to objects in Javascript.
 
-The expression <code>json_encode($responseObject)</code> generates the string _{ "counter": 39 }_.  This string is the JSON representation of the object referred to by <code>$responseObject</code>.
+The expression <code>json_encode($responseObject)</code> generates the string _{ "counter": 39 }_, which looks like the declaration of a Javascript object.  This string is the JSON representation of the array referred to by <code>$responseObject</code>.
 
-The expression <code>print($jsonString)</code> writes the JSON string into the body of the HTTP response message to be returned to the browser.
+The expression <code>print($jsonString)</code> writes the JSON string into the body of the HTTP response message to be returned to the browser.  The browser will construct a Javascript object from the JSON string.
 
-For the AJAX request, use the browser's _XMLHttpRequest_ constructor to communicate with the PHP running on the server side.  Do not use a library such as jQuery to do the AJAX request.  Use the browser's _JSON.parse_ function to parse the response into a Javascript object.  The following code accomplishes this and can be used through out the remainder of the course for all ajax requests.
+For the ajax request, use the browser's _XMLHttpRequest_ constructor to communicate with the PHP script running on the server side.  Do not use a library such as jQuery to do the ajax request; in this course we will focus on learning the browser's built-in mechanism to do ajax.
+
+Use the browser's _JSON.parse_ function to parse the response into a Javascript object.  The following code accomplishes this and can be used through out the remainder of the course for all ajax requests.
 
 ~~~
 // The following ajax function assumes that all data sent and received is in
@@ -65,13 +67,13 @@ function ajax(url, requestObject, responseHandler) {
 }
 ~~~
 
-You can place this code into a file named _ajax.js_ and include it in your html file with the following.
+Place this code in a file named _ajax.js_ and include it in your html file with the following.
 
 ~~~
 <script src="ajax.js"></script>
 ~~~
 
-With the ajax function defined above, you can do something like the following to retrieve the page counter and insert it into the Web page.  You will frequently hear people say "insert it into the DOM".
+With the ajax function defined above, you can do something like the following to retrieve the page counter and insert it into the Web page.
 
 ~~~
 <p>
@@ -87,7 +89,7 @@ ajax('page_views.php', null, function(responseObject) {
 
 ## Video
 
-The following video is old and does not correspond exactly to the code given above.  Try to use the code given above or develop your own code that satisfies the criteria described above.
+The following video is old and does not correspond exactly to the code given above.  Use the code given above or develop your own code that relies directly on XMLHttpRequest.
 
 [Demonstration and discussion of this assignment](https://youtu.be/3EfaUcfKLfY)
 
