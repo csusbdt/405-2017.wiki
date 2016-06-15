@@ -12,7 +12,11 @@ The application should have the following PHP scripts:
 
 file | purpose
 -----|--------
-index.php | the home page, which contains a list of links to all the user blog pages.  When the user is logged in, the page includes a logout button.  When the user is logged out, the page includes a login form.
+index.php | Renders the home page, which contains a list of links to all the user blog pages.  When the user is logged in, the page includes a logout button.  When the user is logged out, the page includes a login form.
+viewblog.php | Displays the blog text for the user specified in a URL as follows: `viewblog.php?u=username`, where _username_ is the username of the owner of the blog text.  For example, for a user to view the blog of Alice, the url would be `viewblog.php?u=alice`.
+editblog.php | Let's a logged in user edit the blog text assigned to them.
+saveblog.php | Receives the blog text sent by HTML form submission.
+
 
 * The home page, `index.php`, which contains a list of links to all the user blog pages.  When the user is logged in, the page includes a logout button.  When the user is not logged in, the page includes a login form.
 * The view blog page, `viewblog.php`, which displays the blog text for the user specified in a URL as follows: `viewblog.php?u=username`, where _username_ is the username of the owner of the blog text.  For example, for a user to view the blog of Alice, the url would be `viewblog.php?u=alice`.
