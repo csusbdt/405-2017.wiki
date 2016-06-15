@@ -18,7 +18,26 @@ Interaction between React components and PHP script should be done be sending an
 
 Re-implement your solution to the [[Login]] assignment using React.  
 
-Your result should be a single page Web application.  The user's browser should load a file named index.html that contains all of the code needed for the application (loaded through script elements).  When the user first loads the application, only the login form should be visible.  After logging in, the click button and logout button should be visible.  When the user clicks the logout button, the page should revert back to displaying the login form only.  All of this activity should be done using React and your ajax code; the browser should not load any other HTML file.
+Your result should be a single page Web application.  The user's browser should load a file named index.html that contains all of the code needed for the application (loaded through script elements).  You can use the following for this purpose.
+
+~~~
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Clickme Application Using React</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.1.0/react.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.1.0/react-dom.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-core/5.8.23/browser.min.js"></script>
+    <script src="ajax.js"></script>
+  </head>
+  <body>
+    <div id="content"></div>
+    <script type="text/babel" src="index.jsx"></script>
+  </body>
+</html>
+~~~
+
+When the user first loads the application, only the login form should be visible.  After logging in, the click button and logout button should be visible.  When the user clicks the logout button, the page should revert back to displaying the login form only.  All of this activity should be done using React and your ajax code; the browser should not load any other HTML file.
 
 You can use the following code to extract the json object from the incoming HTTP message.  The second argument set to true means the json will be extracted into a PHP associative array.  If you set it to false, then the data will be extracted into a PHP object. 
 
