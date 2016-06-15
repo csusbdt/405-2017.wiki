@@ -2,7 +2,7 @@
 
 The purpose of this assignment is to strengthen your understanding of user authentication, authorization and database interaction.  
 
-In this assignment, you will create a system that allows users to publish a very simple blog.  The architecture to use is based on the old fashioned approach of embedding data from the database in the Web pages at HTML generation time on the server, which is technique 1 described in the [[Track1]] assignment.
+In this assignment, you will create a system that allows users to publish a very simple blog.  The architecture to use is based on the old fashioned approach of embedding data from the database in the Web pages at HTML generation time on the server, which is technique 1 described in the [[Track 1]] assignment.
 
 ## Instructions
 
