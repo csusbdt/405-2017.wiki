@@ -10,7 +10,7 @@ After you complete the PHP course, email the teaching assistant a link to your C
 
 The Codecademy lessons are known to have occasional mistakes.  If you suspect a mistake in a particular lesson, you can check the forum comments for discussion and resolution.
 
-## Note
+## Variable scope in PHP
 
 When coming from a C++ background, I feel it is important to understand the scoping rules of PHP.  In particular, if you want a function to have access to a global variable, you need to declare that variable inside the function with the keyword _global_.  See [Variable scope](http://php.net/manual/en/language.variables.scope.php) for more information.  
 
