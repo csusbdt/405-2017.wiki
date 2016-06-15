@@ -17,18 +17,13 @@ viewblog.php | Displays the blog text for the user specified in a URL as follows
 editblog.php | Let's a logged in user edit the blog text assigned to them.
 saveblog.php | Receives the blog text sent by HTML form submission.
 
-
-* The home page, `index.php`, which contains a list of links to all the user blog pages.  When the user is logged in, the page includes a logout button.  When the user is not logged in, the page includes a login form.
-* The view blog page, `viewblog.php`, which displays the blog text for the user specified in a URL as follows: `viewblog.php?u=username`, where _username_ is the username of the owner of the blog text.  For example, for a user to view the blog of Alice, the url would be `viewblog.php?u=alice`.
-* The edit blog page, `editblog.php`, which lets a logged in user edit the blog text assigned to them.
-
 Put all of your work for this assignment in a folder named _blog_ and a database also named _blog_.
 
 Use the PDO classes to interact with the database.  Use __PDO::prepare()__ to escape special characters to be inserted into the database.  Check that users can submit text with apostrophes(') and less than symbols (<).
 
 ## Hint
 
-The modify the blog text of a user, you will need to use an SQL UPDATE comment.  You will need to use the bindParam function of the PDO prepared statement class to get this to work.  The following shows how to do this.
+To modify the blog text of a user, you will need to use an SQL UPDATE command.  You will need to use the bindParam function of the PDO prepared statement class to get this to work.  The following shows how to do this.
 
 ~~~
 $stmt = $dbh->prepare("UPDATE users SET blogtext = :blogtext WHERE username = :username");
