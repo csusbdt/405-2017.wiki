@@ -1,6 +1,6 @@
 ## Overview
 
-There are two ways to build a Web page from database records: (1) incorporate information at server-side page generation time and (2) incorporate information on the client-side via Ajax retrieval.
+There are two ways to build a Web page from database records: (1) incorporate information at server-side page generation time and (2) incorporate information on the client-side via Ajax retrieval.  This assignment focuses on the first way.
 
 In this assignment, you will create a Web page that displays the number of times the page has been retrieved from the server (called page views).  You should do this using technique 1 above (incorporate data during html page generation on the server).  In the next assignment, you will accomplish the same result using technique 2 (incorporate data via Ajax retrieval after the html has been loaded by the browser).
 
