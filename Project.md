@@ -6,10 +6,13 @@ In this assignment you will use React to rebuild the Web application of the [[Bl
 
 Create a blogging system that has the following characteristics.
 
-* When first loaded, the application shows a list of blogs and a login form. 
+* When first loaded, the application shows a list of blogs and a login form (or logout button is the user is already logged in).
 * To view a blog, the user clicks on an item in the blog list.
 * If the user owns the blog she is viewing, then she can edit the blog text.
 * Each authenticated user can edit a single block of blog text associated with their account.
+* In all application states the interface includes either a logout button or a login form according to whether the user is logged in or not.
+
+Use a textarea element when allowing the user to edit their blog text.  This enables multiple lines to be entered.  When editing existing text, the editable textarea element should be initially filled in with the existing blog text to allow the user to make changes to the existing text.
 
 To make this project simple, pre-populate the database with at least 3 users.  You don't need to create the functionality whereby user accounts are created.  However, you need to build your system to handle any number of user accounts, not just 3.
 
