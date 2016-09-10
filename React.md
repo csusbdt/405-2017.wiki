@@ -49,9 +49,9 @@ $request = json_decode(file_get_contents("php://input"), true);
 
 ## Free Tutorials
 
-The following are 2 free interactive tutorials that I am aware of but I did not try.  You might find them useful.
+The following are free interactive tutorials that I am aware of but I did not try.  You might find them useful.
 
-* [Codeschool tutorial on React](https://www.codeschool.com/courses/powering-up-with-react/)
+* [Codeschool tutorial on React](https://www.codeschool.com/courses/powering-up-with-react/) (I believe access to the initial part of the tutorial is free and other parts requires payment.)
 * [Codecademy tutorial on React, part 1](https://www.codecademy.com/learn/react-101)
 * [Codecademy tutorial on React, part 2](https://www.codecademy.com/learn/react-102)
 
