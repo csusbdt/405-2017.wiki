@@ -47,6 +47,14 @@ You can use the following code to extract the json object from the incoming HTTP
 $request = json_decode(file_get_contents("php://input"), true);
 ~~~
 
+## Free Tutorials
+
+The following are 2 free interactive tutorials that I am aware of but I did not try.  You might find them useful.
+
+* [Codeschool tutorial on React](https://www.codeschool.com/courses/powering-up-with-react/)
+* [Codecademy tutorial on React, part 1](https://www.codecademy.com/learn/react-101)
+* [Codecademy tutorial on React, part 2](https://www.codecademy.com/learn/react-102)
+
 ## Video
 
 Here are the videos I recorded while working on this assignment.  These videos are optional -- it might be better for your learning if you try to solve the problem using the React documentation.
