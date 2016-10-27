@@ -5,7 +5,7 @@ __CSE 405 Server Programming at CSUSB in Winter 2017__
 
 | Deadline |    ID   | Points |         Assignment         |   Notes   |
 |----------|:-------:|-------:|----------------------------|-----------|
-| Jan 14   | dom     |   0    | [https://github.com/csusbdt/322-2016/wiki/DOM](DOM)                    | Review as needed. |
+| Jan 14   | dom     |   0    | [DOM](https://github.com/csusbdt/322-2016/wiki/DOM)                    | Review as needed. |
 | Jan 14   | ajax    |   0    | [[Ajax]]                   | Review as needed. |
 | Jan 14   | c9      |  20    | [[Cloud9]]                 |           |
 | Jan 17   | sql     | 100    | [[SQL]]                    |           |
