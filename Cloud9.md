@@ -38,4 +38,4 @@ Send the lab instructor an email with a link to your workspace.   Include your n
 
 ## Video
 
-[Discussion of this assignment](https://youtu.be/iudg_ji9iwk)  Note: this video does not show the csusb Cloud9 team under which you should have your workspace.
+[Discussion of this assignment](https://youtu.be/iudg_ji9iwk)  Note: I created this video before Cloud9 had teams.  For this reason, this video does not show the csusb Cloud9 team under which you should have your workspace.
