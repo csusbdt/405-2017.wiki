@@ -8,7 +8,7 @@
   <dt>Instructor</dt>      <dd>Dr. David Turner</dd>
   <dt>Email</dt>           <dd>dturner@csusb.edu</dd>
   <dt>Office hours</dt>    <dd>TBA</dd>
-  <dt>Teaching Assistant</dt> <dd>TBA</dd>
+  <dt>Lab Instructor</dt> <dd>"Thakshak Gudimetla" <thakshakg93@gmail.com></dd>
   <dt>Course website</dt>  <dd><a href="http://github.com/csusbdt/405-2017/wiki">http://github.com/csusbdt/405-2017/wiki</a><dd>
   <dt>Grade Sheet</dt>     <dd><a href="https://docs.google.com/spreadsheets/d/13uqQoZ0rgnqWFdg93MKbHG3DSYxGAGFGz83NukM6CIk/pubhtml?gid=1&single=true">grade sheet</a></dd>
 </dl>
@@ -17,7 +17,7 @@
 
 This course is 100% Web-­based. There are no exams. All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which are maintained on [the course website](http://github.com/csusbdt/405-2017/wiki).
 
-You will maintain your work in a Cloud9 workspace, which you should share with the teaching assistant and me through our Cloud9 ids __TBA__ and __csusbdt__.  Make sure that we have read-write access to your workspace. We will evaluate your work by reading and running your source code.
+You will maintain your work in a Cloud9 workspace, which you should share with the lab instructor through his Cloud9 id __thakshak__.  Make sure to grant the lab instructor read-write access to your workspace. He will evaluate your work by reading and running your source code.
 
 ## System Requirements
 
