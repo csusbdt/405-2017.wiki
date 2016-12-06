@@ -4,46 +4,38 @@ In this course, you will create a single Cloud9 workspace named _cse405_ and use
 
 ## Instructions
 
-1. Unless you already have one, create a free [Cloud9](http://c9.io/) account.
-2. Create a Cloud9 workspace named __cse405__ using the Custom project type.  You will do all your work in this workspace for the remainder of the course.
-3. Create a file named _index.html_ to serve as the home page for your site.  Include the following list in this file.
-<pre>
-&lt;h2>CSE 405 Assignments&lt;/h2>
-&lt;ul>
-&nbsp;&nbsp;&lt;li>&lt;a href="track1/">track1&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="track2/">track2&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="login/">login&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="blog2/">blog&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="react/">react&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="project/">project&lt;/a>
-&lt;/ul>
-</pre>
-This Web page file should be located directly the root folder of your cse405 workspace. The links within the web page point to folders that contain work from subsequent assignments.  
-4. Share your workspace with the teaching assistant and me, so that we can evaluate your work through out the course.  The teaching assistant's Cloud9 id is _TBA_ and my id is _csusbdt_. Make sure you give us read-write privileges to your workspace.
+Your instructor will use your email to send you an invitation to join the _csusb_ team on Cloud9.  When you receive this email, follow the link to create a free [Cloud9](http://c9.io/) account (if you don't already have one).  Then do the following.
 
+* Create a new workspace within the _csusb_ team with these options:
+   * Workspace name: cse405
+   * Template: Blank
+   * Access: Public
+* Open the new workspace you created
+* Click _Share_ in the top right corner.
+* Under the _Invite People_ box, invite _thakshak_ and _csusbdt_ with _RW_ access.
 
-## Apache2
+You will do all your work in this workspace for the remainder of the course.
 
-In this course, we will control the Cloud9 Apache Webserver in your workspace from the terminal window.  The following command starts the server.
+Create a file named _index.html_ in the workspace.  Add some HTML content to the file. Make sure you save the file when you are done.
 
-    apache2 -k start
+In the bottom pane of the Cloud9 window, open a terminal window if one is not already open.  Issue the following command to start the Apache2 webserver.
 
-Run `apache2 -h` to see more options.
+~~~
+apache2 -k start
+~~~
 
-Issue the following command to discover the URL of your running site.
+In the terminal window, enter the following command to find out the URL of your website.
 
-    echo $C9_HOSTNAME
+~~~
+echo $C9_HOSTNAME
+~~~
 
-I learned how to do this by studying the configuration files under the following folder.
+Copy the url and use in a new browser tab to visit your website.  Verify that you can view the Web page you created (index.html).
 
-    /etc/apache2/
+## Submission
 
-You might want to become familiar with these files to learn more about how to control the Apache Web server.
+Send the lab instructor an email with a link to your workspace.   Include your name in the email and the text _Cloud9 Assignment_ in the subject line your email.
 
 ## Video
 
 [Discussion of this assignment](https://youtu.be/iudg_ji9iwk)
-
-## Submission
-
-Send the teaching assistant an email with your name and a link to your workspace.  The assistant's email address is TBA.  Write _cloud9_ in the subject line of the email.
