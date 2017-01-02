@@ -10,7 +10,6 @@
   <dt>Office hours</dt>    <dd>TBA</dd>
   <dt>Lab Instructor</dt> <dd>"Thakshak Gudimetla" &lt;thakshakg93@gmail.com></dd>
   <dt>Course website</dt>  <dd><a href="http://github.com/csusbdt/405-2017/wiki">http://github.com/csusbdt/405-2017/wiki</a><dd>
-  <dt>Grade Sheet</dt>     <dd><a href="https://docs.google.com/spreadsheets/d/13uqQoZ0rgnqWFdg93MKbHG3DSYxGAGFGz83NukM6CIk/pubhtml?gid=1&single=true">grade sheet</a></dd>
 </dl>
 
 ## Course Format
