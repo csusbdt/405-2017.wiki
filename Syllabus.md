@@ -7,7 +7,7 @@
   <dt>Textbook</dt>        <dd>Various readings available for free on the Web</dd>
   <dt>Instructor</dt>      <dd>Dr. David Turner</dd>
   <dt>Email</dt>           <dd>dturner@csusb.edu</dd>
-  <dt>Office hours</dt>    <dd>TBA</dd>
+  <dt>Office hours</dt>    <dd>M 1:00 - 4:00, R 3:00 - 4:00</dd>
   <dt>Lab Instructor</dt> <dd>"Thakshak Gudimetla" &lt;thakshakg93@gmail.com></dd>
   <dt>Course website</dt>  <dd><a href="http://github.com/csusbdt/405-2017/wiki">http://github.com/csusbdt/405-2017/wiki</a><dd>
 </dl>
